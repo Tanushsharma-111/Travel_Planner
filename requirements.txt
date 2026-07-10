@@ -1,0 +1,16 @@
+# ─────────────────────────────────────────────────────────
+# AI Travel Planner — Python Dependencies
+# Python 3.13+ compatible — all pure-Python wheels,
+# no Visual Studio Build Tools required.
+# Install with: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────
+
+# Flask web framework (3.1.x is the latest stable for Python 3.13)
+Flask==3.1.3
+
+# IBM Watsonx AI SDK — latest release with Python 3.13 support
+# Pulls in pandas, numpy, httpx, requests, etc. automatically
+ibm-watsonx-ai==1.5.14
+
+# Load environment variables from .env file
+python-dotenv==1.2.2

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Travel Planner ✈️</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       SIDEBAR
+  ══════════════════════════════════════ -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <span class="logo-icon">✈️</span>
+      <span class="logo-text">Travel Planner</span>
+    </div>
+
+    <!-- New Chat Button -->
+    <button class="new-chat-btn" id="newChatBtn">
+      <span>＋</span> New Trip
+    </button>
+
+    <!-- Feature highlights -->
+    <div class="sidebar-features">
+      <p class="sidebar-label">What I can do</p>
+      <div class="feature-item">🗺️ Personalized Itineraries</div>
+      <div class="feature-item">🏨 Hotel Recommendations</div>
+      <div class="feature-item">💰 Budget Planning</div>
+      <div class="feature-item">🎒 Packing Checklists</div>
+      <div class="feature-item">🍜 Food Recommendations</div>
+      <div class="feature-item">🌤️ Weather Advice</div>
+    </div>
+
+    <!-- Powered by badge -->
+    <div class="sidebar-footer">
+      <span class="powered-badge">⚡ Powered by IBM Granite</span>
+    </div>
+  </aside>
+
+  <!-- ══════════════════════════════════════
+       MAIN CHAT AREA
+  ══════════════════════════════════════ -->
+  <main class="main">
+
+    <!-- Top Header Bar -->
+    <header class="chat-header">
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle sidebar">☰</button>
+      <div class="header-title">
+        <span class="header-icon">🌍</span>
+        <span>AI Travel Planner</span>
+      </div>
+      <div class="header-subtitle">Powered by IBM Watsonx &amp; Granite</div>
+    </header>
+
+    <!-- Chat Messages Container -->
+    <div class="chat-container" id="chatContainer">
+
+      <!-- Welcome Message (shown before first chat) -->
+      <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-icon">✈️</div>
+        <h1 class="welcome-title">Plan Your Dream Trip</h1>
+        <p class="welcome-subtitle">
+          Your AI travel companion powered by IBM Granite.<br />
+          Tell me where you want to go and I'll create a perfect itinerary!
+        </p>
+        <div class="suggestion-chips">
+          <button class="chip" data-msg="I want to plan a trip to Paris in December with a budget of $2000">
+            🗼 Paris in December
+          </button>
+          <button class="chip" data-msg="Plan a 7-day adventure trip to Manali for 2 people">
+            🏔️ Manali Adventure
+          </button>
+          <button class="chip" data-msg="I want a budget trip to Goa for 4 days with friends">
+            🌊 Goa on a Budget
+          </button>
+          <button class="chip" data-msg="Help me plan a honeymoon trip to Maldives">
+            💑 Maldives Honeymoon
+          </button>
+        </div>
+      </div>
+
+      <!-- Chat messages will be injected here by script.js -->
+      <div id="messagesArea"></div>
+
+      <!-- Typing indicator (hidden by default) -->
+      <div class="typing-indicator" id="typingIndicator" style="display:none;">
+        <div class="typing-bubble">
+          <span class="typing-avatar">🤖</span>
+          <div class="typing-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="typing-text">IBM Granite is thinking…</span>
+        </div>
+      </div>
+
+    </div><!-- /chat-container -->
+
+    <!-- ── Input Bar ── -->
+    <div class="input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="userInput"
+          class="user-input"
+          placeholder="Tell me about your dream trip… (e.g. 'I want to visit Tokyo in March')"
+          rows="1"
+          aria-label="Chat input"
+        ></textarea>
+        <button class="send-btn" id="sendBtn" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+      <p class="input-hint">Press <kbd>Enter</kbd> to send &nbsp;·&nbsp; <kbd>Shift+Enter</kbd> for new line</p>
+    </div>
+
+  </main>
+
+  <!-- Load JavaScript -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

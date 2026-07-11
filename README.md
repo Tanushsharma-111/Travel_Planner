@@ -1,6 +1,6 @@
 # ✈️ AI Travel Planner Agent
 
-A smart travel planning chatbot built with **Flask**, **IBM Watsonx**, and **IBM Granite**.  
+A smart travel planning chatbot 
 Plan your dream trip through a natural conversation — get personalized itineraries, hotel recommendations, packing checklists, and more.
 
 ---
@@ -80,10 +80,6 @@ PROJECT_ID=your_watsonx_project_id_here
 IBM_WATSONX_URL=https://us-south.ml.cloud.ibm.com
 ```
 
-**Where to find your credentials:**
-- **IBM_CLOUD_API_KEY** → [IBM Cloud Console](https://cloud.ibm.com) → Manage → Access (IAM) → API Keys
-- **PROJECT_ID** → [IBM Watson Studio](https://dataplatform.cloud.ibm.com) → Your Project → Settings → General
-- **IBM_WATSONX_URL** → Usually `https://us-south.ml.cloud.ibm.com` for the US South region
 
 ### 5. Run the application
 
@@ -93,26 +89,6 @@ python app.py
 
 Open your browser at: **http://127.0.0.1:5000**
 
----
-
-## 💬 How to Use
-
-1. **Start a conversation** — Type your travel idea or click one of the suggestion chips.
-2. **Answer follow-up questions** — The AI will ask for any missing details (dates, budget, traveller count, etc.).
-3. **Receive your travel plan** — Once enough info is collected, IBM Granite generates:
-   - ✈️ Day-wise itinerary
-   - 🏨 Hotel recommendations
-   - 🚌 Transport suggestions
-   - 💰 Budget breakdown
-   - 🎒 Packing checklist
-   - 🌤️ Weather advice
-   - 🍜 Local food recommendations
-   - 💡 Travel tips
-
-4. **Ask follow-up questions** — Continue the conversation for more details.
-5. **Start over** — Click **New Trip** in the sidebar.
-
----
 
 ## 🔌 API Endpoints
 
@@ -122,42 +98,6 @@ Open your browser at: **http://127.0.0.1:5000**
 | POST   | `/chat`  | Send a message, get an AI response   |
 | POST   | `/reset` | Clear conversation history           |
 
-**POST /chat — Request:**
-```json
-{ "message": "I want to visit Paris in December" }
-```
 
-**POST /chat — Response:**
-```json
-{ "response": "Great choice! Paris in December is magical..." }
-```
 
----
 
-## 🛠️ Troubleshooting
-
-| Problem | Solution |
-|---------|----------|
-| `IBM_CLOUD_API_KEY is not set` | Make sure `.env` exists and has the correct key |
-| `ModuleNotFoundError` | Run `pip install -r requirements.txt` inside your venv |
-| `Connection refused` | Make sure `python app.py` is running before opening the browser |
-| AI returns an error | Check your IBM Watsonx credentials and project ID |
-
----
-
-## 📝 Notes
-
-- Conversation history is stored in the Flask **session** (server-side, per browser tab).
-- No database is used — keep it simple for hackathon purposes.
-- The model ID used is `ibm/granite-13b-chat-v2`. You can change it in `app.py` if needed.
-
----
-
-## 🏆 Built For
-
-**College Hackathon — AI/ML Track**  
-3rd Year B.Tech (AI & Machine Learning)
-
----
-
-*Powered by IBM Watsonx & IBM Granite* ⚡

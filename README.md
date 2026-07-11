@@ -81,14 +81,6 @@ IBM_WATSONX_URL=https://us-south.ml.cloud.ibm.com
 ```
 
 
-### 5. Run the application
-
-```bash
-python app.py
-```
-
-Open your browser at: **http://127.0.0.1:5000**
-
 
 ## 🔌 API Endpoints
 

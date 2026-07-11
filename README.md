@@ -1,6 +1,7 @@
 # ✈️ AI Travel Planner Agent
 
-A smart travel planning chatbot 
+A smart travel planning chatbot built with **Flask**, **IBM Watsonx**, and **IBM Granite**.  
+Plan your dream trip...
 Plan your dream trip through a natural conversation — get personalized itineraries, hotel recommendations, packing checklists, and more.
 
 ---
@@ -10,7 +11,7 @@ Plan your dream trip through a natural conversation — get personalized itinera
 | Layer     | Technology                         |
 |-----------|------------------------------------|
 | Backend   | Python 3.13+ · Flask 3.1.3         |
-| AI Model  | IBM Granite (`granite-13b-chat-v2`)|
+| AI Model  | IBM Granite (`ibm/granite-4-h-small`) |
 | AI Cloud  | IBM Watsonx AI (`ibm-watsonx-ai 1.5.14`) |
 | Frontend  | HTML · CSS · Vanilla JavaScript    |
 | AJAX      | Fetch API (no jQuery)              |
